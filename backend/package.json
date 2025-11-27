@@ -1,0 +1,1 @@
+{"name":"mrx-backend","version":"1.0.0","description":"MRX backend server (Express + proxy RENIEC)","main":"server.js","scripts":{"start":"node server.js"},"license":"ISC","dependencies":{"cors":"^2.8.5","express":"^4.21.2"},"keywords":[],"author":"","type":"commonjs"}
